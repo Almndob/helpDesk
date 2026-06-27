@@ -1,0 +1,428 @@
+/* 
+ * ملف الأنماط الرئيسي لنظام دعم العملاء
+ * تاريخ الإنشاء: 10 أبريل 2025
+ */
+
+/* إعدادات عامة */
+:root {
+    --primary-color: #0d6efd;
+    --secondary-color: #6c757d;
+    --success-color: #198754;
+    --danger-color: #dc3545;
+    --warning-color: #ffc107;
+    --info-color: #0dcaf0;
+    --light-color: #f8f9fa;
+    --dark-color: #212529;
+}
+
+body {
+    font-family: 'Tajawal', sans-serif;
+    background-color: #f5f5f5;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* تنسيق الروابط */
+a {
+    color: var(--primary-color);
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+a:hover {
+    color: #0a58ca;
+    text-decoration: underline;
+}
+
+/* تنسيق البطاقات */
+.card {
+    border-radius: 0.5rem;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.card-header {
+    border-radius: 0.5rem 0.5rem 0 0 !important;
+}
+
+/* تنسيق الأزرار */
+.btn {
+    border-radius: 0.3rem;
+    padding: 0.5rem 1.5rem;
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.btn-primary:hover {
+    background-color: #0a58ca;
+    border-color: #0a58ca;
+}
+
+.btn-outline-primary {
+    color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+/* تنسيق النماذج */
+.form-control {
+    border-radius: 0.3rem;
+    padding: 0.5rem 1rem;
+    border: 1px solid #ced4da;
+}
+
+.form-control:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+}
+
+.form-label {
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+}
+
+/* تنسيق شريط التنقل */
+.navbar {
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand {
+    font-weight: 700;
+    font-size: 1.5rem;
+}
+
+/* تنسيق تذييل الصفحة */
+footer {
+    margin-top: 3rem;
+}
+
+footer a {
+    color: #fff;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: #f8f9fa;
+    text-decoration: underline;
+}
+
+/* تنسيق الأسئلة الشائعة */
+.accordion-button:not(.collapsed) {
+    background-color: rgba(13, 110, 253, 0.1);
+    color: var(--primary-color);
+}
+
+.accordion-button:focus {
+    box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+}
+
+/* تنسيق الرسائل التنبيهية */
+.alert {
+    border-radius: 0.3rem;
+    padding: 1rem;
+    margin-bottom: 1rem;
+}
+
+/* تنسيق الجداول */
+.table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-bottom: 1rem;
+}
+
+.table th {
+    background-color: #f8f9fa;
+    font-weight: 600;
+}
+
+.table th, .table td {
+    padding: 0.75rem;
+    vertical-align: middle;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.table-hover tbody tr:hover {
+    background-color: rgba(13, 110, 253, 0.05);
+}
+
+/* تنسيق الشارات */
+.badge {
+    padding: 0.35em 0.65em;
+    font-size: 0.75em;
+    font-weight: 500;
+    border-radius: 0.25rem;
+}
+
+.badge-new {
+    background-color: var(--info-color);
+    color: white;
+}
+
+.badge-in-progress {
+    background-color: var(--warning-color);
+    color: #212529;
+}
+
+.badge-resolved {
+    background-color: var(--success-color);
+    color: white;
+}
+
+/* تنسيق صفحة تسجيل الدخول والتسجيل */
+.auth-form {
+    max-width: 450px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background-color: white;
+    border-radius: 0.5rem;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.auth-form .form-title {
+    text-align: center;
+    margin-bottom: 2rem;
+    color: var(--primary-color);
+}
+
+/* تنسيق صفحة الاستفسارات */
+.inquiry-card {
+    margin-bottom: 1rem;
+    transition: all 0.3s ease;
+}
+
+.inquiry-card:hover {
+    transform: translateY(-5px);
+}
+
+.inquiry-status {
+    display: inline-block;
+    padding: 0.25rem 0.5rem;
+    border-radius: 0.25rem;
+    font-size: 0.875rem;
+    font-weight: 500;
+}
+
+.inquiry-status-new {
+    background-color: var(--info-color);
+    color: white;
+}
+
+.inquiry-status-in-progress {
+    background-color: var(--warning-color);
+    color: #212529;
+}
+
+.inquiry-status-resolved {
+    background-color: var(--success-color);
+    color: white;
+}
+
+/* تنسيق صفحة تفاصيل الاستفسار */
+.inquiry-details {
+    background-color: white;
+    border-radius: 0.5rem;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.inquiry-details .inquiry-title {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+.inquiry-details .inquiry-meta {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+    color: var(--secondary-color);
+}
+
+.inquiry-details .inquiry-description {
+    margin-bottom: 1.5rem;
+    padding: 1rem;
+    background-color: #f8f9fa;
+    border-radius: 0.3rem;
+}
+
+/* تنسيق الردود */
+.response {
+    margin-bottom: 1.5rem;
+    padding: 1rem;
+    border-radius: 0.3rem;
+}
+
+.response-user {
+    background-color: #e9f5ff;
+    border-right: 4px solid var(--primary-color);
+}
+
+.response-admin {
+    background-color: #f0f0f0;
+    border-right: 4px solid var(--secondary-color);
+}
+
+.response .response-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.5rem;
+    color: var(--secondary-color);
+    font-size: 0.875rem;
+}
+
+.response .response-content {
+    margin-bottom: 0;
+}
+
+/* تنسيق نموذج الرد */
+.response-form {
+    background-color: white;
+    border-radius: 0.5rem;
+    padding: 1.5rem;
+}
+
+/* تنسيق الدردشة المباشرة */
+.chat-container {
+    display: flex;
+    height: 70vh;
+    background-color: white;
+    border-radius: 0.5rem;
+    overflow: hidden;
+}
+
+.chat-sidebar {
+    width: 30%;
+    background-color: #f8f9fa;
+    border-left: 1px solid #dee2e6;
+    overflow-y: auto;
+}
+
+.chat-main {
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+}
+
+.chat-header {
+    padding: 1rem;
+    background-color: var(--primary-color);
+    color: white;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.chat-messages {
+    flex: 1;
+    padding: 1rem;
+    overflow-y: auto;
+}
+
+.chat-input {
+    padding: 1rem;
+    background-color: #f8f9fa;
+    border-top: 1px solid #dee2e6;
+}
+
+.chat-message {
+    margin-bottom: 1rem;
+    max-width: 70%;
+}
+
+.chat-message-sender {
+    margin-right: auto;
+    background-color: #e9f5ff;
+    border-radius: 0.5rem 0.5rem 0 0.5rem;
+    padding: 0.75rem;
+}
+
+.chat-message-receiver {
+    margin-left: auto;
+    background-color: #f0f0f0;
+    border-radius: 0.5rem 0.5rem 0.5rem 0;
+    padding: 0.75rem;
+}
+
+.chat-message-meta {
+    font-size: 0.75rem;
+    color: var(--secondary-color);
+    margin-top: 0.25rem;
+}
+
+/* تنسيق لوحة تحكم المشرف */
+.admin-dashboard {
+    background-color: white;
+    border-radius: 0.5rem;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.admin-dashboard .dashboard-title {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+}
+
+.admin-dashboard .dashboard-stats {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1.5rem;
+}
+
+.admin-dashboard .stat-card {
+    background-color: #f8f9fa;
+    border-radius: 0.5rem;
+    padding: 1.5rem;
+    width: 30%;
+    text-align: center;
+}
+
+.admin-dashboard .stat-card .stat-value {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+.admin-dashboard .stat-card .stat-label {
+    font-size: 1rem;
+    color: var(--secondary-color);
+}
+
+/* تنسيق للأجهزة المحمولة */
+@media (max-width: 768px) {
+    .admin-dashboard .dashboard-stats {
+        flex-direction: column;
+    }
+
+    .admin-dashboard .stat-card {
+        width: 100%;
+        margin-bottom: 1rem;
+    }
+
+    .chat-container {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .chat-sidebar, .chat-main {
+        width: 100%;
+    }
+
+    .chat-sidebar {
+        border-left: none;
+        border-bottom: 1px solid #dee2e6;
+    }
+}
+
+/* استيراد خط Tajawal من Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&display=swap');
